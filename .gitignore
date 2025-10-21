@@ -1,0 +1,7 @@
+
+checkpoints
+results
+training
+validation
+.env
+__pycache__

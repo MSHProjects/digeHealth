@@ -1,0 +1,13 @@
+torch
+torchaudio
+fastapi
+uvicorn
+websockets
+scikit-learn
+pandas
+librosa
+matplotlib
+python-dotenv
+boto3
+rich
+python-multipart
