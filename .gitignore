@@ -5,3 +5,4 @@ training
 validation
 .env
 __pycache__
+semiLabeling
